@@ -1,0 +1,10 @@
+# MST Protocol
+> Memory/Skill/Tool registry protocol + stdlib-only Python reference implementation for AI agents, by Suraj Singh (Apache-2.0). Records each task as a Memory+Skill+Tool bundle in local SQLite; retrieval gate before new tasks returns reuse/adapt/research-new with time-decayed lexical-hash scores (ranking scores, not probabilities). Stored tools are data, never executed. Code/design only — no registry data or memory contents in this repo.
+
+## Key files
+- README.md: overview, quick start, CLI
+- SPEC.md: implementation contract
+- docs/ARCHITECTURE.md: components, data model, lifecycle bridge
+- mst.py: registry + CLI (init/record/retrieve/execute/force-research/decay/audit/review/template)
+- always_on.py: host-agnostic pre/post-turn lifecycle bridge with redaction and honest partial receipts
+- tests/: unittest regression contract
